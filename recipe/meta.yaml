@@ -1,5 +1,5 @@
 {% set name = "lifelib" %}
-{% set version = "0.17.4" %}
+{% set version = "0.17.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/lifelib-{{ version }}.tar.gz
-  sha256: f20eb204643aa0cab9f07aaa016d9bc349d9d36074b44a9ca98bd62d78ebcb9e
+  sha256: 5c8c5fcf72c68413479f78943193019a745ec0dd19367d26ec5582e8eddebdc8
 
 build:
   entry_points:
